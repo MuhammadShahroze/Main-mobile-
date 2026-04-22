@@ -18,6 +18,19 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'doc.richtext': 'description',
+  'bell.fill': 'notifications',
+  'person.crop.circle': 'person',
+  'graduationcap.fill': 'school',
+  'creditcard.fill': 'credit-card',
+  globe: 'public',
+  sparkles: 'auto-awesome',
+  'line.3.horizontal.decrease.circle': 'tune',
+  'checkmark.circle.fill': 'check-circle',
+  'chevron.down': 'expand-more',
+  pencil: 'edit',
+  'clipboard.list': 'checklist',
+  clock: 'access-time',
 } as IconMapping;
 
 /**
